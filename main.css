@@ -1,0 +1,112 @@
+
+/*Page colors: background, text, and accent*/
+:root {
+    --bg: #ffffff;
+    --text: #222222;
+    --accent: #1f3a5f
+}
+
+/*Page layout and text*/
+body {
+    /*Page width*/
+    max-width: 900px;
+    /*Center the page*/
+    margin: 0 auto;
+    /*Font*/
+    font-family: Arial, sans-serif;
+    /*Space between the lines*/
+    line-height: 1.6;
+    /*Text Color*/
+    background: var(--bg);
+    color: var(--text)
+}
+
+/*Header background, color, spacing*/
+header {
+    background: #1f3a5f;
+    color: white;
+    padding: 24px 40px;
+}
+
+/*Header look like buttons*/
+header a{
+    display: inline-block;
+    background:white;
+    color: #1f3a5f;
+    padding: 8px 16px;
+    margin: 0 8px 8px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*color, boarder, text and font size*/
+h2{
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+/*Side spacing for page content*/
+h2, h3 ,p , ul{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+/*Line up name and city with buttons*/
+header h1, header p{
+    margin-left: 0;
+}
+
+/* Two columns */
+.columns {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 32px;
+    padding: 0 40px;
+}
+
+.columns h2, .columns h3, .columns p, .columns ul {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.columns ul {
+    padding-left: 20px;
+}
+
+/* Phones: stack into one column */
+@media (max-width: 700px) {
+    .columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Smaller titles and tighter spacing */
+h3 {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+h3 + p {
+    margin-top: 0;
+}
+
+/* Dark mode colors */
+body.dark {
+    --bg: #121212;
+    --text: #e6e6e6;
+    --accent: #8fb8f0;
+}
+
+/* Dark mode button */
+#theme-btn {
+    padding: 8px 16px;
+    border: 2px solid white;
+    border-radius: 6px;
+    background: transparent;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
