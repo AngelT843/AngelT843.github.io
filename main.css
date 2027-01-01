@@ -1,4 +1,4 @@
-
+/*Angel Cody-Thompson Resume Website 28Dec2026 */
 /*Page colors: background, text, and accent*/
 :root {
     --bg: #eef2f7;
@@ -40,7 +40,7 @@ header a{
     font-weight: bold;
 }
 
-/*color, boarder, text and font size*/
+/*color, border, text and font size*/
 h2{
     color: var(--accent);
     border-bottom: 2px solid var(--accent);
@@ -109,4 +109,5 @@ body.dark {
     color: white;
     font-weight: bold;
     cursor: pointer;
+    font-size: 20px;
 }
